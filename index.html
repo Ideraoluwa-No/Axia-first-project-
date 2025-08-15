@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-blue-500 min-h-screen">
+    
+    <h1 class=" text-3x1 font-bold mb-4 mt-4 text-center text-white">User Profile Directory</h1>
+
+    <div class="flex items-center gap-2 mb-2 justify-center m-5 ">
+        <input id="search" type="text" placeholder="Search by name" class="border border-gray-300 rounded-full px-4 py-2 focus:ring-2 focus:ring-blue-500 w-full lg:w-lg bg-white ">
+    </div>
+
+    <div id="toggle-btn">
+        <button id="themeToggle" class="px-3 py-1 rounded bg-gray-200 dark:bg-gray_700 dark:text-white ml-4">
+            Light Mode
+        </button>
+    </div>
+
+    <div id="user-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-4"></div>
+
+    
+
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
